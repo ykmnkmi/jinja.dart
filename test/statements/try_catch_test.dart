@@ -1,12 +1,11 @@
-@TestOn('vm')
+@TestOn('vm || chrome')
 library;
 
 import 'package:jinja/jinja.dart';
-import 'package:jinja/reflection.dart';
 import 'package:test/test.dart';
 
 void main() {
-  var env = Environment(getAttribute: getAttribute);
+  var env = Environment();
 
   group('TryCatch', () {
     test('no error', () {

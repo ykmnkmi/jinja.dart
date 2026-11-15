@@ -1,9 +1,17 @@
-@TestOn('vm')
+@TestOn('vm || chrome')
 library;
 
 import 'package:jinja/jinja.dart';
-import 'package:jinja/reflection.dart';
+import 'package:jinja/src/runtime.dart';
 import 'package:test/test.dart';
+
+Object? getAttribute(String attribute, Object? object) {
+  return switch ((object, attribute)) {
+    (List<Object?> list, 'add') => list.add,
+    (LoopContext loop, 'index0') => loop.index0,
+    _ => throw ArgumentError(),
+  };
+}
 
 void main() {
   var env = Environment(getAttribute: getAttribute);

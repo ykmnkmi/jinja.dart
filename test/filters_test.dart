@@ -1,10 +1,9 @@
-@TestOn('vm')
+@TestOn('vm || chrome')
 library;
 
 import 'dart:math' show Random;
 
 import 'package:jinja/jinja.dart';
-import 'package:jinja/reflection.dart';
 import 'package:jinja/src/utils.dart';
 import 'package:test/test.dart';
 
@@ -30,6 +29,20 @@ class User {
 
 bool noFilterNamedF(TemplateError error) {
   return error.message == "No filter named 'f'.";
+}
+
+Object? getAttribute(String attribute, Object? object) {
+  return switch ((object, attribute)) {
+    (FirstName user, 'first') => user.first,
+    (FirstName(), 'last') => null,
+    (FullName user, 'first') => user.first,
+    (FullName user, 'last') => user.last,
+    (User user, 'name') => user.name,
+    (Map<Object?, Object?> map, 'entries') => map.entries,
+    (Map<Object?, Object?> map, 'real') => map['real'],
+    (Map<Object?, Object?> map, 'value') => map['value'],
+    _ => throw ArgumentError(),
+  };
 }
 
 void main() {
