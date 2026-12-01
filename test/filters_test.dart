@@ -192,7 +192,7 @@ void main() {
     test('float', () {
       var tmpl = env.fromString('{{ value|float }}');
       expect(tmpl.render({'value': '42'}), equals('${42.0}')); // `42` on JS.
-      expect(tmpl.render({'value': 'abc'}), equals('0.0'));
+      expect(tmpl.render({'value': 'abc'}), equals('${0.0}')); // `0` on JS.
       expect(tmpl.render({'value': '32.32'}), equals('32.32'));
     });
 
