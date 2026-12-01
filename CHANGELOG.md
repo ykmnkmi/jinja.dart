@@ -1,13 +1,22 @@
-## 0.7.2 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.7.1..0.7.2))
+## 0.8.0
+- Bump the SDK to 3.14.0.
+- Bump dependencies.
+- Move to a new IR renderer.
+- Added:
+  - More package tests.
+- Removed:
+  - `package:jinja/reflection.dart`.
+
+## 0.7.2
 - Bump `textwrap` to `^2.2.1`.
 - Fix multiple `extends` error.
 - Fix `replace` filter.
 - Update `README.md`.
 
-## 0.7.1 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.7.0..0.7.1))
+## 0.7.1
 - Bump the SDK to 3.13.0. Add new lints. Run the formatter. Use the new constructor syntax.
 
-## 0.7.0  ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.6.7..0.7.0))
+## 0.7.0
 - Bump SDK version to 3.12.0.
 - Internal changes:
   - `Lexer` rewrite
@@ -22,16 +31,16 @@
   - `TemplatesNotFound`:
     - `names`
 
-## 0.6.7 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.6.6..0.6.7))
+## 0.6.7
 - Bump SDK version to 3.11.0.
 - Update dependencies.
 - Format.
 
-## 0.6.6 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.6.5..0.6.6))
+## 0.6.6
 - Fixed:
   - Fix macro hoisting and runtime argument wrapping #40
 
-## 0.6.5 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/0.6.4..0.6.5))
+## 0.6.5
 - Added:
   - Expressions:
     - Ternary operator (`condition ? trueValue : falseValue`) as alternative to
@@ -52,14 +61,14 @@
 - Fixed:
   - Optimizer bug in dict literal constant evaluation
 
-## 0.6.4 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/1c0015b..0.6.4))
+## 0.6.4
 - Refactoring.
 
-## 0.6.3 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/e686f50..1c0015b))
+## 0.6.3
 - Fix `autoReload` logic.
 - Refactoring.
 
-## 0.6.2 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/3464f33..e686f50))
+## 0.6.2
 - Added:
   - Statements:
     - `try-catch` block:
@@ -73,7 +82,7 @@
   - Filters:
     - `runtimetype`
 
-## 0.6.1 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/88996f8..3464f33))
+## 0.6.1
 - Added:
   - List slices `{{ list[start:stop] }}`.
   - `UndefinedError` exception
@@ -86,7 +95,7 @@
   - Filters:
     - `null` (`none` alias)
 
-## 0.6.0 ([diff](https://github.com/ykmnkmi/jinja.dart/compare/c12244e6..88996f8))
+## 0.6.0
 - Bump SDK version to 3.3.0.
 - Update dependencies.
 - Internal changes.
